@@ -29,6 +29,7 @@ export function personOrgGraph() {
           'https://umbracocommunity.social/@warrenbuckley',
           'https://stackoverflow.com/users/69795/warren-buckley',
           'https://forum.umbraco.com/u/warren',
+          'https://community.umbraco.com/p/warrenbuckley/', // Umbraco community profile (links back to this site)
           CERTIFICATION.profileUrl, // Umbraco's certified developer page for Warren
           'https://umb.fyi/@warrenbuckley',
           'https://sessionize.com/warrenbuckley/',
