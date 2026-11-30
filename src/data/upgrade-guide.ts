@@ -219,7 +219,7 @@ export const FAQ_ITEMS = [
   {
     question: 'What happens if I stay on Umbraco 13?',
     answer:
-      'From 14 December 2026, Umbraco releases no more security fixes for Umbraco 13, and the .NET 8 it runs on is already out of support. The site keeps working, but any vulnerability found from then on stays open.',
+      'From 14th December 2026, Umbraco releases no more security fixes for Umbraco 13, and the .NET 8 it runs on is already out of support. The site keeps working, but any vulnerability found from then on stays open.',
   },
   {
     question: 'Should I upgrade to Umbraco 17, 18 or 19?',

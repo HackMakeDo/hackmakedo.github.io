@@ -67,11 +67,16 @@ export function supportStatus(v: UmbracoVersion, on: Date = new Date()): Support
   return 'Supported';
 }
 
+/** "31st July 2021": UK style with an ordinal day, as Warren writes dates. */
 export function formatDate(iso: string): string {
-  return new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', {
-    day: 'numeric',
-    month: 'long',
-    year: 'numeric',
-    timeZone: 'UTC',
-  });
+  const date = new Date(`${iso}T00:00:00Z`);
+  const day = date.getUTCDate();
+  const month = date.toLocaleDateString('en-GB', { month: 'long', timeZone: 'UTC' });
+  return `${day}${ordinalSuffix(day)} ${month} ${date.getUTCFullYear()}`;
+}
+
+/** 1st, 2nd, 3rd, 4th … 11th, 12th, 13th … 21st, 22nd, 23rd … 31st. */
+function ordinalSuffix(day: number): string {
+  if (day >= 11 && day <= 13) return 'th';
+  return { 1: 'st', 2: 'nd', 3: 'rd' }[day % 10] ?? 'th';
 }
