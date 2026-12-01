@@ -31,12 +31,12 @@ const faqItems = [
   {
     question: 'My site is on Umbraco 8 or older. Can you help?',
     answer:
-      'Yes. Older sites cannot be upgraded in place to the current release, so the content and code move to a new Umbraco 17 site instead.',
+      'Yes. Although older sites cannot be directly upgraded in place to the current release, the content and code can be upgraded through intermediate versions.',
   },
   {
     question: 'How do you charge?',
     answer:
-      "I work by the day, week or month. Before we start, I'll give you a rough idea of how long the work should take, so you can plan a budget. Projects often change as they go, and paying for time means we can adapt without renegotiating a quote.",
+      "I work by the day, week or month. Before we start, I'll give you a rough idea of how long the work should take, so you can plan a budget.",
   },
   {
     question: 'How soon can you start?',
@@ -60,7 +60,7 @@ const faqItems = [
     trail={[{ label: 'Home', href: '/' }, { label: 'Umbraco upgrades' }]}
     eyebrow="Hire"
     title="Umbraco upgrades"
-    lead="Umbraco 13 reaches end of life on 14th December 2026, and the .NET 8 it runs on is already out of support. I upgrade Umbraco sites to Umbraco 17, the current long-term support release."
+    lead="Umbraco 13 reaches end of life on 14th December 2026, the .NET 8 it runs on is already out of support. I can upgrade Umbraco sites to Umbraco 17, which is the current long-term support release."
   >
     <div class="hmd-hero__actions hmd-mt-8">
       <Button href="#contact-h">Get in touch</Button>
@@ -81,21 +81,19 @@ const faqItems = [
       <ServiceCard
         number="02"
         title=".NET 8 support has ended"
-        description="Umbraco 13 runs on .NET 8, which Microsoft stopped supporting on 10th November 2026. Umbraco 17 runs on .NET 10, supported until 14th November 2028."
+        description="Umbraco 13 runs on .NET 8, which Microsoft stopped supporting on 10th November 2026. So you are already out of support from Microsoft."
         linkHref="https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core"
         linkLabel="Microsoft's .NET support policy ↗"
       />
       <ServiceCard
         number="03"
         title="A rebuilt backoffice"
-        description="Since Umbraco 14 the backoffice is built with web components. Custom AngularJS dashboards and property editors need rebuilding to work in it."
-        linkHref="https://docs.umbraco.com/umbraco-cms/get-started/upgrading-and-migrating/upgrade-details"
-        linkLabel="Umbraco's upgrade guide ↗"
+        description="Since Umbraco 14, the Umbraco backoffice technology stack has been rebuilt with web components. The previous custom AngularJS dashboards and property editors need rebuilding to work in it as they stop working."
       />
       <ServiceCard
         number="04"
-        title="Years of support ahead"
-        description="Umbraco 17 is a long-term support release, with security fixes until 27th November 2028."
+        title="Years of support & new features ahead"
+        description="Umbraco 17 is a long-term support release, with security fixes until 27th November 2028. Upgrading to it means you can stay on a supported version for years, and benefit from new features as they are released."
         linkHref="https://umbraco.com/blog/umbraco-17-lts-release/"
         linkLabel="Umbraco 17 LTS announcement ↗"
       />
@@ -134,14 +132,13 @@ const faqItems = [
     </Prose>
   </Section>
 
+  <!-- TODO -->
   <Section heading={{ eyebrow: 'Why me', lead: 'Where I can', boxed: 'help', id: 'me-h' }}>
     <Grid variant="2">
       <ServiceCard
         number="01"
         title="Your custom backoffice code"
         description="Custom AngularJS dashboards and property editors don't work in the new backoffice. I rebuild them as web components with Lit, the way I build my own extensions for Umbraco 14 and later, such as ContentLock, Examine Peek and Manifest Peek."
-        linkHref="/work/"
-        linkLabel="See my extensions"
       />
       <ServiceCard
         number="02"
@@ -150,8 +147,9 @@ const faqItems = [
       />
     </Grid>
   </Section>
+  <!-- TODO -->
 
-  <Section panel heading={{ lead: 'From an', boxed: 'upgrade', id: 'said-h' }} containerVariant="text">
+  <Section panel heading={{ lead: 'Client', boxed: 'feedback', id: 'said-h' }} containerVariant="text">
     <Testimonial
       paragraphs={simone.data.quote.slice(0, 1)}
       name={simone.data.name}

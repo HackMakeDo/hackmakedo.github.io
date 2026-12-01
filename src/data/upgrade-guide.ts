@@ -192,7 +192,7 @@ export const GOTCHAS: Change[] = [
   { title: 'A long first boot', html: 'The Umbraco 15 block editor migration runs when the upgraded site first starts, and the site doesn\'t respond until it finishes. On a big site, that can be a long time.' },
   { title: 'A different rich text editor', html: 'TinyMCE becomes Tiptap in Umbraco 16, and rich text data types are migrated during the upgrade. TinyMCE plugins don\'t work in Tiptap.' },
   { title: 'Dates that move', html: 'Umbraco 17 converts stored system dates to UTC, using the time zone it detects for the server.' },
-  { title: 'Finding alternatives to packages', html: 'Some packages are no longer supported, or haven\'t been updated for newer versions of Umbraco. Each one needs an alternative that does the same job, or rebuilding, or removing, and that can change the plan.' },
+  { title: 'Finding alternatives to packages', html: 'Some packages are no longer supported, or haven\'t been updated for newer versions of Umbraco. Each one needs an alternative that does the same job, rebuilding it, or removing it, and that can change the plan.' },
 ];
 
 /**

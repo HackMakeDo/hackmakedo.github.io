@@ -49,7 +49,6 @@ const toc = [
   { id: 'rebuild-h', label: 'Upgrade or rebuild?' },
   { id: 'stages-h', label: 'The upgrade in four stages' },
   { id: 'gotchas-h', label: 'What catches people out' },
-  { id: 'me-h', label: "How I'd do your upgrade" },
   { id: 'faq-h', label: 'Questions' },
 ];
 ---
@@ -109,7 +108,7 @@ const toc = [
               two years.
             </p>
             <p>
-              I can do the upgrade for you, as a <a href="/umbraco-freelancer/">freelancer</a> or <a href="/umbraco-contractor/">contractor</a>.
+              I am able to do the upgrade for you, as a <a href="/umbraco-freelancer/">freelancer</a> or <a href="/umbraco-contractor/">contractor</a>.
             </p>
           </Prose>
         </section>
@@ -124,15 +123,15 @@ const toc = [
               release, with security fixes until <strong>{formatDate(v17.endOfLife)}</strong>.
             </p>
             <p>
-              If you can, keep going with the standard-term releases, Umbraco 18, 19 and 20, rather
-              than sit on 17 until the next big LTS jump. Each one is a much smaller step, and Umbraco marks code as obsolete before
-              it removes it, so taking each release shows you what to fix before it breaks.
+              If you can, keep going with the standard-term releases Umbraco 18, 19 and 20. Rather
+              than sit on 17 until the next big LTS jump. Each one is a much smaller step, Umbraco marks code as obsolete before
+              it removes it. By taking each release in smaller jumps shows you what to fix before it breaks before the next one, and keeps your site up to date with the latest features.
             </p>
             <p>
-              That way,{' '}
+              That way {' '}
               {isReleased(v21)
                 ? 'the move to Umbraco 21, the next long-term support release,'
-                : `when Umbraco 21, the next long-term support release, arrives (due ${formatDate(v21.released)}), the move to it`}
+                : `when Umbraco 21, the next long-term support release, arrives on ${formatDate(v21.released)}. The move to it`}
               {' '}won't be so much work.
             </p>
             <p>
@@ -173,8 +172,8 @@ const toc = [
           <SectionHeading lead="What changed from" boxed="13 to 17" id="changes-h" />
           <Prose>
             <p>
-              Four major versions sit between 13 and 17. You don't install each one, but you do take on the changes each
-              one brings. Most of them are in Umbraco 14, which replaced the whole backoffice.
+              Four major versions sit between 13 and 17. Even if you don't install each one, you do take on the changes each
+              one brings. Most of them are in Umbraco 14, which replaced the whole backoffice technology stack.
             </p>
           </Prose>
           <div class="hmd-mt-8">
@@ -186,7 +185,7 @@ const toc = [
           <SectionHeading lead="How big is your" boxed="upgrade?" id="checklist-h" />
           <Prose>
             <p>
-              Tick off what applies to your site (ticks aren't saved). The more you tick, the bigger the upgrade, and the
+              Tick off what applies to your site (ticks aren't saved). The more you tick, the bigger the upgrade and the
               more it pays to plan it properly.
             </p>
           </Prose>
@@ -197,7 +196,7 @@ const toc = [
             <CtaCard title="Ticked more than a couple?" buttonLabel="Get in touch">
               <p>
                 If you ticked more than a couple of items, the upgrade is likely to be a bigger job. I can help you plan
-                it, and do it for you if you like.
+                it, or do it start to finish if you prefer.
               </p>
             </CtaCard>
           </div>
@@ -250,18 +249,17 @@ const toc = [
           <SectionHeading lead="The upgrade in four" boxed="stages" id="stages-h" />
           <Prose>
             <p>
-              A 13 to 17 upgrade comes in four stages. How long each one takes depends on what you ticked above, and on a
-              big site with custom backoffice code, the last one can be most of the work.
+              Umbraco 13 to 17 upgrades comes in four stages. How long each one takes depends on what you ticked above.
             </p>
           </Prose>
           <div class="hmd-mt-8">
             <Steps steps={STAGES} />
           </div>
           <div class="hmd-mt-8">
-            <CtaCard title="Rather hand all four to someone?" buttonLabel="Talk about your upgrade">
+            <CtaCard title="Rather hand all four tasks to someone else?" buttonLabel="Talk about your upgrade">
               <p>
-                I upgrade Umbraco sites to Umbraco 17 as a freelancer or contractor, working remotely from the UK, and I
-                build extensions for the new backoffice myself.
+                That's where I come in, I can take care of all four stages for you. I can also build any 
+                custom backoffice code your site needs, as I do for my own extensions.
               </p>
             </CtaCard>
           </div>
@@ -277,38 +275,6 @@ const toc = [
               ))}
             </ul>
           </Prose>
-        </section>
-
-        <section aria-labelledby="me-h">
-          <SectionHeading lead="How I'd do your" boxed="upgrade" id="me-h" />
-          <Prose>
-            <p>
-              I'm an Umbraco Certified Master and nine-time Umbraco MVP, and I build extensions for the new backoffice
-              myself. When I upgraded the Council of the European Union's site from Umbraco 13 to 16, about 90% of the
-              work was rebuilding its integrations and extensions as web components.
-            </p>
-            <p>
-              It starts with a call or an email about your site. Every Umbraco site is built differently, with its own
-              packages and customisations, so I look into how yours is built, and what it needs, before saying how long
-              the upgrade should take. That is also when we decide whether to upgrade as it is, or reshape the content
-              around newer Umbraco features.
-            </p>
-            <p>
-              After that first call, I can give you an estimate of how long the upgrade will take and what it will cost.
-            </p>
-            <p>I've also written about <a href="/blog/topic/bellissima/">building for the new backoffice</a> on my blog.</p>
-          </Prose>
-          <div class="hmd-mt-8">
-            <Testimonial
-              paragraphs={simone.data.quote.slice(0, 1)}
-              name={simone.data.name}
-              profileHref={simone.data.linkedinUrl}
-              roleAndCompany={`${simone.data.role}, ${simone.data.company} · via LinkedIn`}
-            />
-          </div>
-          <div class="hmd-hero__actions hmd-mt-8">
-            <Button href="#contact-h">Get in touch about your upgrade</Button>
-          </div>
         </section>
 
         <section aria-labelledby="faq-h">
