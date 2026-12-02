@@ -233,7 +233,7 @@ export const FAQ_ITEMS = [
   {
     question: 'How do you charge?',
     answer:
-      "I work by the day, week or month. Before we start, I'll give you a rough idea of how long the work should take, so you can plan a budget. Projects often change as they go, and paying for time means we can adapt without renegotiating a quote.",
+      "I work by the day, week or month. Before we start, I'll give you a rough idea of how long the work should take, so you can plan a budget.",
   },
   {
     question: 'How long does an upgrade from 13 to 17 take?',
