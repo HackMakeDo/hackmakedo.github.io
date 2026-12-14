@@ -76,7 +76,7 @@ const toc = [
     trail={[{ label: 'Home', href: '/' }, { label: 'Umbraco upgrades', href: '/umbraco-upgrades/' }, { label: '13 to 17 guide' }]}
     eyebrow="Guide"
     title={TITLE}
-    lead={`Umbraco 13 reaches end of life on ${formatDate(v13.endOfLife)}.`}
+    lead={`Umbraco 13 reached end of life on ${formatDate(v13.endOfLife)}.`}
   >
     <p class="hmd-pagehead__lead">
       You can upgrade straight to Umbraco 17. Most of the work is in what Umbraco 14 removed: the AngularJS backoffice, Nested Content, the old grid and macros. 
@@ -99,8 +99,8 @@ const toc = [
           <SectionHeading lead="Why upgrade" boxed="now" id="why-h" />
           <Prose>
             <p>
-              Because Umbraco 13 stops getting security fixes on <strong>{formatDate(v13.endOfLife)}</strong>, and the <a href="https://devblogs.microsoft.com/dotnet/dotnet-8-9-end-of-support/">.NET 8 it runs on
-              is already out of support</a>. The site won't stop working that day, but any vulnerability found after it stays
+              Because Umbraco 13 stopped getting security fixes on <strong>{formatDate(v13.endOfLife)}</strong>, and the <a href="https://devblogs.microsoft.com/dotnet/dotnet-8-9-end-of-support/">.NET 8 it runs on
+              is already out of support</a>. The site didn't stop working that day, but any vulnerability found since then stays
               open on your site.
             </p>
             <p>
